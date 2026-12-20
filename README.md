@@ -23,5 +23,5 @@ Usar el extractor gratuito para atraer docentes y academias. Después, ofrecer p
 
 - El reconocimiento depende de la nitidez, la tipografía y el contraste de la imagen; el usuario puede corregir el resultado.
 - El OCR se ejecuta en el navegador. Tesseract puede descargar datos de idioma al primer uso.
-- Se aceptan imágenes. Los PDF deben convertirse a imagen antes de subirlos.
+- La interfaz acepta JPG, PNG y WEBP. Convierte los PDF a imagen antes de subirlos.
 - No se guardan imágenes ni textos en una cuenta o servidor.
