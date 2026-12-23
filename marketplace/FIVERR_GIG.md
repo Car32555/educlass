@@ -57,8 +57,8 @@ Confirmaré los requisitos y la configuración de imagen e idioma dentro de Five
 | Package | Price | Delivery | Scope |
 |---|---:|---:|---|
 | Basic | $59 | 3 days | Branded OCR tool configured for Spanish or English, editable result, .txt download, source files, setup guide, one revision |
-| Standard | $139 | 5 days | Basic plus Spanish and English interface and OCR language choice, image preview, one revision |
-| Premium | $249 | 7 days | Standard plus one additional Tesseract-supported OCR language, custom wording, and two revisions; confirm language support before ordering |
+| Standard | $149 | 5 days | Basic plus Spanish and English interface and OCR language choice, image preview, one revision |
+| Premium | $269 | 7 days | Standard plus one additional Tesseract-supported OCR language, custom wording, and two revisions; confirm language support before ordering |
 
 Confirm Fiverr's current package controls, category, delivery settings, and final scope before publishing.
 
@@ -91,7 +91,7 @@ Hosting, domain, payment processing, and tax invoices are not included.
 
 ## Seller math
 
-Fiverr states that freelancers receive 80% of the purchase amount. Two $139 Standard orders would therefore be **$222.40 before payout fees, taxes, and currency conversion**. This is a target calculation, not a sales forecast.
+Fiverr states that freelancers receive 80% of the purchase amount. Two $149 Standard orders would therefore be **$238.40 before payout fees, taxes, and currency conversion**. This is a target calculation, not a sales forecast.
 
 ## Policy and profile notes
 
