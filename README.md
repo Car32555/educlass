@@ -2,6 +2,15 @@
 
 EduClass convierte fotos de fichas impresas en texto editable con OCR en el navegador. La primera herramienta es gratuita y no requiere crear una cuenta.
 
+## Demo
+
+- [Open the EduClass Vercel preview](https://educlass-git-codex-educlass-teacher-tools-car32555s-projects.vercel.app) (Vercel marked the preview Ready).
+- [Open the public project in StackBlitz](https://stackblitz.com/github/Car32555/educlass?startScript=dev&title=EduClass).
+
+## Offer
+
+- [Bilingual Fiverr Gig draft](marketplace/FIVERR_GIG.md)
+
 ## Ejecutar
 
 ```sh
